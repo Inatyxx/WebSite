@@ -149,9 +149,10 @@ const translations = {
   'project.tag.ai':  { fr: 'Développé avec l\'IA', en: 'Built with AI' },
 
   'project.6.title': { fr: 'Tapis', en: 'Tapis' },
+  'project.6.tag':   { fr: 'Conçu et piloté avec Claude Code', en: 'Designed and led with Claude Code' },
   'project.6.desc':  {
-    fr: `Jeux de cartes en ligne entre amis : coinche, dutch, tarot et président. Les parties se jouent en temps réel via Socket.IO, dans le navigateur ou directement comme activité Discord. La connexion Discord est optionnelle et sert à retrouver ses statistiques et son apparence.`,
-    en: `Online card games to play with friends: coinche, dutch, tarot and président. Games run in real time over Socket.IO, in the browser or directly as a Discord activity. Discord sign-in is optional and keeps your stats and appearance.`
+    fr: `Jeux de cartes en ligne entre amis : coinche, dutch, tarot et président, dans le navigateur ou comme activité Discord. Claude Code a écrit le code. Je me suis occupé du découpage en jalons, des choix produit (règles, cosmétiques, admin), de la mise en ligne et de la base de données (Render, Neon), de la sécurité et des pages légales.`,
+    en: `Online card games with friends: coinche, dutch, tarot and président, in the browser or as a Discord activity. Claude Code wrote the code. I handled the milestones, the product decisions (rules, cosmetics, admin), the deployment and database (Render, Neon), security and the legal pages.`
   },
   'project.btn.play': { fr: 'Jouer →', en: 'Play →' },
   'project.btn':     { fr: 'Voir sur Itch.io →',      en: 'View on Itch.io →' },
@@ -269,11 +270,11 @@ Object.assign(translations, {
   'skills.group.languages':  { fr: 'Langages',                    en: 'Languages' },
   'skills.group.devtools':   { fr: 'Outils de développement',     en: 'Development tools' },
   'skills.group.platforms':  { fr: 'Environnements & plateformes', en: 'Environments & platforms' },
-  'skills.group.management': { fr: 'Gestion & méthodes',          en: 'Version control & methods' },
+  'skills.group.management': { fr: 'Gestion & méthodes',          en: 'Management & methods' },
   'skills.group.ai':         { fr: 'IA & productivité',           en: 'AI & productivity' },
   'skills.group.methods':    { fr: 'Concepts',                    en: 'Concepts' },
 
-  'skills.ai.assisted': { fr: "Développement assisté par IA", en: 'AI-assisted development' },
+  'skills.ai.assisted': { fr: "Développement assisté par IA (Claude Code)", en: 'AI-assisted development (Claude Code)' },
   'skills.ai.mcp':      { fr: 'Serveurs MCP',                 en: 'MCP servers' },
   'skills.ai.prompt':   { fr: 'Prompt engineering',           en: 'Prompt engineering' },
   'skills.ai.review':   { fr: "Relecture critique de code IA", en: 'Critical review of AI output' },
@@ -286,6 +287,8 @@ Object.assign(translations, {
   'skills.m.doc':        { fr: 'Documentation technique',     en: 'Technical documentation' },
   'skills.m.gdpr':       { fr: 'Conformité RGPD',             en: 'GDPR compliance' },
   'skills.m.agile':      { fr: 'Méthodes agiles',             en: 'Agile methods' },
+  'skills.m.milestones': { fr: 'Gestion de projet par jalons', en: 'Milestone-based project management' },
+  'skills.m.production': { fr: 'Mise en production (Render, Cloudflare, Neon Postgres)', en: 'Deployment (Render, Cloudflare, Neon Postgres)' },
   'skills.m.waterfall':  { fr: 'Cycle en V / cascade',        en: 'Waterfall / V-model' },
 
   'skills.legend.hot':  { fr: 'Maîtrisé',    en: 'Proficient' },
