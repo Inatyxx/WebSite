@@ -24,7 +24,6 @@ body {
   background-color: var(--bg);
   color: var(--text);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
 }
 
 /* Noise texture overlay */
@@ -76,6 +75,12 @@ img { max-width: 100%; display: block; }
 
 .brand .dot {
   color: var(--accent-2);
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 .site-nav ul {
@@ -181,6 +186,7 @@ img { max-width: 100%; display: block; }
 .hero {
   padding: 5rem 0 4rem;
   position: relative;
+  overflow-x: clip; /* les halos dépassent sur les côtés */
 }
 
 /* Ambient glow blobs */
@@ -513,47 +519,6 @@ img { max-width: 100%; display: block; }
   margin: 0 auto;
 }
 
-/* Carte large : mise en page horizontale quand elle occupe seule sa rangée */
-@media (min-width: 900px) {
-  .project-card.project-wide {
-    display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-    align-items: stretch;
-  }
-
-  .project-card.project-wide .project-video {
-    height: 100%;
-    object-fit: cover;
-    object-position: top;
-  }
-
-  .project-card.project-wide .project-body {
-    padding: 2rem 2.2rem;
-    justify-content: center;
-  }
-
-  /* La description ne s'étire pas : le contenu reste groupé */
-  .project-card.project-wide .project-body p {
-    flex: 0 1 auto;
-  }
-
-  /* Dans la modale, elle reprend la disposition verticale des autres cartes */
-  .project-card.project-wide.in-modal {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .project-card.project-wide.in-modal .project-video {
-    aspect-ratio: 16/9;
-    height: auto;
-    min-height: 0;
-  }
-
-  .project-card.project-wide.in-modal .project-body {
-    padding: 1.25rem 1.4rem;
-  }
-}
-
 .project-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -574,6 +539,7 @@ img { max-width: 100%; display: block; }
   width: 100%;
   aspect-ratio: 16/9;
   object-fit: cover;
+  object-position: top;
   display: block;
   background: #0a0d1f;
   overflow: hidden;
@@ -623,7 +589,7 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
 }
 
-/* Projet mis en avant : le plus proche du profil visé */
+/* Projet mis en avant */
 .project-featured {
   border-color: rgba(91,62,255,0.4);
   box-shadow: 0 0 0 1px rgba(91,62,255,0.12), 0 12px 36px rgba(0,0,0,0.28);
@@ -951,6 +917,7 @@ body.modal-open {
 
   .site-nav ul {
     flex-direction: column;
+    align-items: flex-start;
     gap: 0.25rem;
     width: 100%;
   }
@@ -986,7 +953,7 @@ body.modal-open {
 }
 
 .section-header h2 {
-  font-size: 1.8rem;
+  font-size: clamp(1.4rem, 7vw, 1.8rem);
   font-weight: 800;
   letter-spacing: -0.03em;
 }

@@ -9,20 +9,20 @@ const translations = {
   'nav.projects':    { fr: 'Projets',    en: 'Projects' },
   'nav.contact':     { fr: 'Contact',    en: 'Contact' },
 
-  'hero.subtitle':   { fr: '// Étudiant ingénieur · ECE Lyon', en: '// Engineering student · ECE Lyon' },
+  'hero.subtitle':   { fr: '// Chef de projet digital en alternance · ECE Lyon', en: '// Digital project manager apprentice · ECE Lyon' },
   'hero.bio':        {
-    fr: `Je suis en 1ʳᵉ année du cycle ingénieur à l'ECE Lyon, majeure Digital Transformation & Innovation,
-         après un Bachelor en développement de jeux vidéo à Gaming Campus Lyon.
-         Ce qui m'intéresse aujourd'hui, c'est l'automatisation et les outils internes :
-         je cherche un poste de chef de projet en transformation digitale ou d'ingénieur en automatisation industrielle.`,
-    en: `I'm in my first year of the engineering cycle at ECE Lyon, majoring in Digital Transformation & Innovation,
-         after a bachelor's degree in video game development at Gaming Campus Lyon.
-         What interests me now is automation and internal tooling:
-         I'm looking for a role as a digital transformation project manager or an industrial automation engineer.`
+    fr: `Je suis en ING3 à l'ECE Lyon — première année du cycle ingénieur, majeure Digital Transformation & Innovation —
+         et en alternance chez Eurex comme chef de projet digital, au service IT.
+         Après un Bachelor en développement de jeux vidéo, ce sont l'automatisation
+         et les outils internes qui m'intéressent aujourd'hui.`,
+    en: `I'm in the first year of the engineering cycle at ECE Lyon, majoring in Digital Transformation & Innovation,
+         and working at Eurex as an apprentice digital project manager in the IT department.
+         After a bachelor's degree in video game development, automation
+         and internal tooling are what interest me now.`
   },
   'hero.availability': {
-    fr: 'Recherche un stage ou une alternance à partir de septembre 2026',
-    en: 'Looking for an internship or apprenticeship from September 2026'
+    fr: 'En alternance chez Eurex depuis octobre 2026',
+    en: 'Apprentice at Eurex since October 2026'
   },
   'hero.cta.projects': { fr: 'Voir mes projets', en: 'See my projects' },
   'hero.cta.contact':  { fr: 'Me contacter',     en: 'Get in touch' },
@@ -30,43 +30,55 @@ const translations = {
   /* ---- EXPÉRIENCE ---- */
   'exp.title': { fr: 'Expérience',                en: 'Experience' },
   'exp.note':  {
-    fr: `Trois étés, trois entreprises, et à chaque fois le même type de mission : reprendre un processus qui tournait à la main et l'automatiser.`,
-    en: `Three summers, three companies, and each time the same kind of job: take a process that ran by hand and automate it.`
+    fr: `Trois étés, trois entreprises, et à chaque fois le même type de mission : outiller ou automatiser un travail existant. Je suis aujourd'hui en alternance chez l'une d'elles.`,
+    en: `Three summers, three companies, and each time the same kind of job: build tooling for existing work, or automate it. I'm now on an apprenticeship at one of them.`
   },
   'exp.tag.team': { fr: 'Travail en équipe', en: 'Teamwork' },
+  'exp.tag.pm':   { fr: 'Gestion de projet', en: 'Project management' },
+  'exp.tag.rest': { fr: 'API REST', en: 'REST API' },
+  'exp.tag.gdpr': { fr: 'RGPD', en: 'GDPR' },
 
-  'exp.1.period': { fr: 'Mai – Août 2026',  en: 'May – August 2026' },
-  'exp.1.org':    { fr: 'Ciril Group',      en: 'Ciril Group' },
-  'exp.1.place':  { fr: 'Lyon · Stage de 3ᵉ année', en: 'Lyon · 3rd-year internship' },
-  'exp.1.role':   { fr: `Modernisation d'un générateur d'états tableur`, en: 'Modernising a spreadsheet report generator' },
+  'exp.1.period': { fr: 'Depuis octobre 2026', en: 'Since October 2026' },
+  'exp.1.org':    { fr: 'Groupe Eurex',        en: 'Eurex Group' },
+  'exp.1.place':  { fr: 'Service IT · Alternance', en: 'IT department · Apprenticeship' },
+  'exp.1.role':   { fr: 'Chef de projet digital', en: 'Digital project manager' },
   'exp.1.desc':   {
+    fr: `Retour chez Eurex, cette fois en alternance, un an après mon stage de 2ᵉ année de Bachelor.`,
+    en: `Back at Eurex, this time as an apprentice, a year after my second-year bachelor's internship.`
+  },
+
+  'exp.2.period': { fr: 'Mai – Août 2026',  en: 'May – August 2026' },
+  'exp.2.org':    { fr: 'Ciril Group',      en: 'Ciril Group' },
+  'exp.2.place':  { fr: 'Lyon · Stage de 3ᵉ année de Bachelor', en: 'Lyon · 3rd-year bachelor internship' },
+  'exp.2.role':   { fr: `Modernisation d'un générateur d'états tableur`, en: 'Modernising a spreadsheet report generator' },
+  'exp.2.desc':   {
     fr: `Au sein de l'atelier de développement « toolkit », utilisé par les produits de la gamme Ciril : remplacement du format de sortie SYLK par le format XLSX (Excel Open XML) dans l'outil de production d'états. Rédaction et automatisation d'une suite de tests couvrant les fonctionnalités migrées, puis documentation du travail réalisé pour faciliter le transfert de connaissances. Développement en C, sous Windows et Linux.`,
     en: `Within the "toolkit" development workshop used across the Ciril product range: replacing the legacy SYLK output format with XLSX (Excel Open XML) in the report-production tool. Wrote and automated a test suite covering the migrated features, then documented the work to support knowledge transfer. Developed in C, on both Windows and Linux.`
   },
 
-  'exp.2.period': { fr: 'Mai – Juillet 2025', en: 'May – July 2025' },
-  'exp.2.org':    { fr: 'Groupe Eurex',       en: 'Eurex Group' },
-  'exp.2.place':  { fr: 'Expertise comptable · Stage de 2ᵉ année', en: 'Accountancy firm · 2nd-year internship' },
-  'exp.2.role':   { fr: 'Automatisation du traitement des DSN', en: 'Automating payroll-declaration processing' },
-  'exp.2.desc':   {
+  'exp.3.period': { fr: 'Mai – Juillet 2025', en: 'May – July 2025' },
+  'exp.3.org':    { fr: 'Groupe Eurex',       en: 'Eurex Group' },
+  'exp.3.place':  { fr: 'Expertise comptable · Stage de 2ᵉ année de Bachelor', en: 'Accountancy firm · 2nd-year bachelor internship' },
+  'exp.3.role':   { fr: 'Automatisation du traitement des DSN', en: 'Automating payroll-declaration processing' },
+  'exp.3.desc':   {
     fr: `Développement de scripts Python pour automatiser le traitement des DSN : appels aux API JDC, Microsoft Graph et LockSelf, gestion des tokens d'authentification, anonymisation RGPD des données et transfert automatisé vers SharePoint. Structuration du code, mise en place du logging et rédaction de la documentation technique.`,
     en: `Built Python scripts to automate the processing of French payroll declarations (DSN): calls to the JDC, Microsoft Graph and LockSelf APIs, authentication-token handling, GDPR anonymisation of the data and automated transfer to SharePoint. Structured the codebase, set up logging and wrote the technical documentation.`
   },
 
-  'exp.3.period': { fr: 'Juin – Juillet 2024', en: 'June – July 2024' },
-  'exp.3.org':    { fr: 'CIRC (OMS)',          en: 'IARC (WHO)' },
-  'exp.3.place':  { fr: 'Lyon · Stage de 1ʳᵉ année', en: 'Lyon · 1st-year internship' },
-  'exp.3.role':   { fr: 'Dashboards et automatisation de données cliniques', en: 'Dashboards and clinical-data automation' },
-  'exp.3.desc':   {
-    fr: `Initiation au produit RedCap, puis recherche de solutions pour transférer des bases de données entre les différents serveurs du centre. Création et modélisation de dashboards de visualisation à l'aide d'une API et du langage Python, et automatisation de l'insertion d'images cliniques dans une base RedCap.`,
-    en: `Onboarding onto the RedCap platform, then researching ways to migrate databases between the centre's servers. Designed and built visualisation dashboards using an API and Python, and automated the insertion of clinical images into a RedCap database.`
+  'exp.4.period': { fr: 'Juin – Juillet 2024', en: 'June – July 2024' },
+  'exp.4.org':    { fr: 'CIRC (OMS)',          en: 'IARC (WHO)' },
+  'exp.4.place':  { fr: 'Lyon · Stage de 1ʳᵉ année de Bachelor', en: 'Lyon · 1st-year bachelor internship' },
+  'exp.4.role':   { fr: 'Dashboards et automatisation de données cliniques', en: 'Dashboards and clinical-data automation' },
+  'exp.4.desc':   {
+    fr: `Initiation au produit RedCap, puis recherche de solutions pour transférer des bases de données entre les différents serveurs du centre. Création et modélisation de dashboards de visualisation à l'aide d'une API et du langage Python, et recherche de solutions pour automatiser l'insertion d'images cliniques dans une base RedCap.`,
+    en: `Onboarding onto the RedCap platform, then researching ways to migrate databases between the centre's servers. Designed and built visualisation dashboards using an API and Python, and researched ways to automate the insertion of clinical images into a RedCap database.`
   },
 
-  'exp.4.period': { fr: 'Juin 2022',        en: 'June 2022' },
-  'exp.4.org':    { fr: 'La Nuit du Code',  en: 'La Nuit du Code' },
-  'exp.4.place':  { fr: 'Lycée Vaugelas, Chambéry', en: 'Lycée Vaugelas, Chambéry' },
-  'exp.4.role':   { fr: '🏆 Vainqueur — niveau Première', en: '🏆 Winner — Year 12 level' },
-  'exp.4.desc':   {
+  'exp.5.period': { fr: 'Juin 2022',        en: 'June 2022' },
+  'exp.5.org':    { fr: 'La Nuit du Code',  en: 'La Nuit du Code' },
+  'exp.5.place':  { fr: 'Lycée Vaugelas, Chambéry', en: 'Lycée Vaugelas, Chambéry' },
+  'exp.5.role':   { fr: '🏆 Vainqueur — niveau Première', en: '🏆 Winner — Year 12 level' },
+  'exp.5.desc':   {
     fr: `Développement d'un projet Python en équipe dans un temps limité, en conditions de concours.`,
     en: `Team-built Python project delivered under contest time pressure.`
   },
@@ -77,8 +89,8 @@ const translations = {
   'form.1.period': { fr: '2026 – 2029', en: '2026 – 2029' },
   'form.1.school': { fr: 'ECE Lyon',    en: 'ECE Lyon' },
   'form.1.detail': {
-    fr: `Cycle ingénieur — Majeure Digital Transformation & Innovation, 1ʳᵉ année.`,
-    en: `Engineering cycle — Digital Transformation & Innovation Major, 1st year.`
+    fr: `Cycle ingénieur, 1ʳᵉ année (ING3) — Majeure Digital Transformation & Innovation, en alternance.`,
+    en: `Engineering cycle, first year — Digital Transformation & Innovation Major, on an apprenticeship.`
   },
 
   'form.2.period': { fr: '2023 – 2026',          en: '2023 – 2026' },
@@ -109,8 +121,8 @@ const translations = {
   },
   'projects.group.school':        { fr: 'Projets de cursus — Bachelor G.Tech', en: 'Coursework — Bachelor G.Tech' },
   'projects.group.school.note':   {
-    fr: `Projets encadrés, réalisés en équipe sur une à deux semaines. Chaque carte précise l'effectif et la part que j'ai tenue.`,
-    en: `Supervised projects, built in teams over one to two weeks. Each card states the team size and the part I handled.`
+    fr: `Projets encadrés, menés sur des délais courts pendant mon Bachelor.`,
+    en: `Supervised projects, built on short deadlines during my bachelor's degree.`
   },
 
   'project.2.title': { fr: 'PokémonLike',             en: 'PokémonLike' },
@@ -135,6 +147,13 @@ const translations = {
 
   'project.status.progress': { fr: 'En cours — 2026', en: 'In progress — 2026' },
   'project.tag.ai':  { fr: 'Développé avec l\'IA', en: 'Built with AI' },
+
+  'project.6.title': { fr: 'Tapis', en: 'Tapis' },
+  'project.6.desc':  {
+    fr: `Jeux de cartes en ligne entre amis : coinche, dutch, tarot et président. Les parties se jouent en temps réel via Socket.IO, dans le navigateur ou directement comme activité Discord. La connexion Discord est optionnelle et sert à retrouver ses statistiques et son apparence.`,
+    en: `Online card games to play with friends: coinche, dutch, tarot and président. Games run in real time over Socket.IO, in the browser or directly as a Discord activity. Discord sign-in is optional and keeps your stats and appearance.`
+  },
+  'project.btn.play': { fr: 'Jouer →', en: 'Play →' },
   'project.btn':     { fr: 'Voir sur Itch.io →',      en: 'View on Itch.io →' },
   'project.btn.open': { fr: 'Ouvrir le projet →',     en: 'Open project →' },
   'project.close':   { fr: 'Fermer',                  en: 'Close' },
@@ -220,8 +239,8 @@ document.addEventListener('DOMContentLoaded', initLangSwitcher);
 Object.assign(translations, {
   'about.title': { fr: 'Qui suis-je ?',     en: 'Who am I?' },
   'about.p1': {
-    fr: `J'ai commencé par un Bachelor en développement de jeux vidéo à Gaming Campus Lyon. J'y ai pris de bonnes bases en programmation, mais ce sont mes trois stages qui m'ont orienté ailleurs : à chaque fois, il s'agissait de reprendre un processus qui tournait à la main et de l'automatiser. C'est ce qui m'a décidé à rejoindre le cycle ingénieur de l'ECE Lyon, en majeure Digital Transformation & Innovation.`,
-    en: `I started with a bachelor's degree in video game development at Gaming Campus Lyon. It gave me solid programming foundations, but it was my three internships that pointed me somewhere else: every time, the job was to take a process that ran by hand and automate it. That's what made me join the engineering cycle at ECE Lyon, majoring in Digital Transformation & Innovation.`
+    fr: `J'ai commencé par un Bachelor en développement de jeux vidéo à Gaming Campus Lyon. J'y ai pris de bonnes bases en programmation, mais ce sont mes trois stages qui m'ont orienté ailleurs : à chaque fois, il s'agissait d'outiller ou d'automatiser un travail existant. C'est ce qui m'a décidé à rejoindre le cycle ingénieur de l'ECE Lyon, en majeure Digital Transformation & Innovation.`,
+    en: `I started with a bachelor's degree in video game development at Gaming Campus Lyon. It gave me solid programming foundations, but it was my three internships that pointed me somewhere else: every time, the job was to build tooling for existing work, or automate it. That's what made me join the engineering cycle at ECE Lyon, majoring in Digital Transformation & Innovation.`
   },
   'about.p2': {
     fr: `En dehors du code, je grimpe et je fais du snowboard. Deux sports où on progresse lentement et où il faut s'y reprendre à beaucoup de fois avant que ça passe.`,
