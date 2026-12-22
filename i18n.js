@@ -61,8 +61,8 @@ const translations = {
   'exp.3.place':  { fr: 'Expertise comptable · Stage de 2ᵉ année de Bachelor', en: 'Accountancy firm · 2nd-year bachelor internship' },
   'exp.3.role':   { fr: 'Automatisation du traitement des DSN', en: 'Automating payroll-declaration processing' },
   'exp.3.desc':   {
-    fr: `Développement de scripts Python pour automatiser le traitement des DSN : appels aux API JDC, Microsoft Graph et LockSelf, gestion des tokens d'authentification, anonymisation RGPD des données et transfert automatisé vers SharePoint. Le traitement couvre une dizaine d'années de DSN. Structuration du code, mise en place du logging et rédaction de la documentation technique.`,
-    en: `Built Python scripts to automate the processing of French payroll declarations (DSN): calls to the JDC, Microsoft Graph and LockSelf APIs, authentication-token handling, GDPR anonymisation of the data and automated transfer to SharePoint. The processing covers around ten years of declarations. Structured the codebase, set up logging and wrote the technical documentation.`
+    fr: `Développement de scripts Python pour automatiser le traitement des DSN : appels aux API JDC, Microsoft Graph et LockSelf, gestion des tokens d'authentification, anonymisation RGPD des données et transfert automatisé vers SharePoint. Structuration du code, mise en place du logging et rédaction de la documentation technique. L'outil est depuis passé en production et couvre une dizaine d'années de DSN.`,
+    en: `Built Python scripts to automate the processing of French payroll declarations (DSN): calls to the JDC, Microsoft Graph and LockSelf APIs, authentication-token handling, GDPR anonymisation of the data and automated transfer to SharePoint. Structured the codebase, set up logging and wrote the technical documentation. The tool has since gone into production and covers around ten years of declarations.`
   },
 
   'exp.4.period': { fr: 'Juin – Juillet 2024', en: 'June – July 2024' },
