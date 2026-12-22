@@ -52,8 +52,8 @@ const translations = {
   'exp.2.place':  { fr: 'Lyon · Stage de 3ᵉ année de Bachelor', en: 'Lyon · 3rd-year bachelor internship' },
   'exp.2.role':   { fr: `Modernisation d'un générateur d'états tableur`, en: 'Modernising a spreadsheet report generator' },
   'exp.2.desc':   {
-    fr: `Au sein de l'atelier de développement « toolkit », utilisé par les produits de la gamme Ciril : remplacement du format de sortie SYLK par le format XLSX (Excel Open XML) dans l'outil de production d'états. Rédaction et automatisation d'une suite de tests couvrant les fonctionnalités migrées, puis documentation du travail réalisé pour faciliter le transfert de connaissances. Développement en C, sous Windows et Linux.`,
-    en: `Within the "toolkit" development workshop used across the Ciril product range: replacing the legacy SYLK output format with XLSX (Excel Open XML) in the report-production tool. Wrote and automated a test suite covering the migrated features, then documented the work to support knowledge transfer. Developed in C, on both Windows and Linux.`
+    fr: `Au sein de l'atelier de développement « toolkit », utilisé par les produits de la gamme Ciril : remplacement du format de sortie SYLK par le format XLSX (Excel Open XML) dans l'outil de production d'états. Tous les états produits par l'outil sortent désormais en XLSX. Rédaction et automatisation d'une suite de tests couvrant les fonctionnalités migrées, puis documentation du travail réalisé pour faciliter le transfert de connaissances. Développement en C, sous Windows et Linux.`,
+    en: `Within the "toolkit" development workshop used across the Ciril product range: replacing the legacy SYLK output format with XLSX (Excel Open XML) in the report-production tool. Every report the tool produces now comes out in XLSX. Wrote and automated a test suite covering the migrated features, then documented the work to support knowledge transfer. Developed in C, on both Windows and Linux.`
   },
 
   'exp.3.period': { fr: 'Mai – Juillet 2025', en: 'May – July 2025' },
@@ -61,8 +61,8 @@ const translations = {
   'exp.3.place':  { fr: 'Expertise comptable · Stage de 2ᵉ année de Bachelor', en: 'Accountancy firm · 2nd-year bachelor internship' },
   'exp.3.role':   { fr: 'Automatisation du traitement des DSN', en: 'Automating payroll-declaration processing' },
   'exp.3.desc':   {
-    fr: `Développement de scripts Python pour automatiser le traitement des DSN : appels aux API JDC, Microsoft Graph et LockSelf, gestion des tokens d'authentification, anonymisation RGPD des données et transfert automatisé vers SharePoint. Structuration du code, mise en place du logging et rédaction de la documentation technique.`,
-    en: `Built Python scripts to automate the processing of French payroll declarations (DSN): calls to the JDC, Microsoft Graph and LockSelf APIs, authentication-token handling, GDPR anonymisation of the data and automated transfer to SharePoint. Structured the codebase, set up logging and wrote the technical documentation.`
+    fr: `Développement de scripts Python pour automatiser le traitement des DSN : appels aux API JDC, Microsoft Graph et LockSelf, gestion des tokens d'authentification, anonymisation RGPD des données et transfert automatisé vers SharePoint. Le traitement couvre une dizaine d'années de DSN. Structuration du code, mise en place du logging et rédaction de la documentation technique.`,
+    en: `Built Python scripts to automate the processing of French payroll declarations (DSN): calls to the JDC, Microsoft Graph and LockSelf APIs, authentication-token handling, GDPR anonymisation of the data and automated transfer to SharePoint. The processing covers around ten years of declarations. Structured the codebase, set up logging and wrote the technical documentation.`
   },
 
   'exp.4.period': { fr: 'Juin – Juillet 2024', en: 'June – July 2024' },
