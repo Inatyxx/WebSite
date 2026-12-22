@@ -131,9 +131,12 @@ const translations = {
     en: `Playable console Pokémon clone, built by three people in one week, with pixel-by-pixel rendering through ANSI escape codes. I handled serialisation — JSON data loading and save files — and the battle damage formula, ported from the official Pokémon games.`
   },
   'project.3.title': { fr: 'HungryShark But Better',  en: 'HungryShark But Better' },
-  'project.3.desc':  { fr: 'Jeu Unity dont l\'environnement est généré procéduralement à partir de FastNoiseLite.', en: 'Unity game whose environment is procedurally generated using FastNoiseLite.' },
+  'project.3.desc':  {
+    fr: `Jeu Unity réalisé à deux en une semaine. J'ai fait la génération procédurale du terrain avec FastNoiseLite, le déplacement du requin à la souris, le score, le chrono et l'écran de fin pour rejouer.`,
+    en: `Unity game made by two people in one week. I did the procedural terrain generation with FastNoiseLite, the mouse-controlled shark movement, the score, the timer and the end screen to play again.`
+  },
   'project.4.title': { fr: 'WatchList',               en: 'WatchList' },
-  'project.4.desc':  { fr: 'Tracker de films et séries avec recherche TMDB, affiches et suivi épisode par épisode pour les séries.', en: 'Movie and TV tracker with TMDB search, posters, and per-episode tracking for series.' },
+  'project.4.desc':  { fr: 'Tracker de films et séries avec recherche TMDB, affiches et suivi épisode par épisode pour les séries. Claude Code a écrit le code.', en: 'Movie and TV tracker with TMDB search, posters, and per-episode tracking for series. Claude Code wrote the code.' },
   'project.5.title': { fr: 'La Grande Famigilia', en: 'La Grande Famigilia' },
   'project.5.desc':  {
     fr: `Jeu de cartes 2D réalisé à deux en cinq jours. J'ai pris en charge toute la partie interface : architecture MVC sur l'ensemble des menus, système de slots et d'inventaire, transitions et animations de cartes. Le jeu a été testé en direct par le streamer Crocodyle.`,
@@ -146,10 +149,9 @@ const translations = {
   'project.btn.repo':  { fr: 'Voir le code sur GitHub →', en: 'View the code on GitHub →' },
 
   'project.status.progress': { fr: 'En cours — 2026', en: 'In progress — 2026' },
-  'project.tag.ai':  { fr: 'Développé avec l\'IA', en: 'Built with AI' },
+  'project.tag.claude': { fr: 'Conçu et piloté avec Claude Code', en: 'Designed and led with Claude Code' },
 
   'project.6.title': { fr: 'Tapis', en: 'Tapis' },
-  'project.6.tag':   { fr: 'Conçu et piloté avec Claude Code', en: 'Designed and led with Claude Code' },
   'project.6.desc':  {
     fr: `Jeux de cartes en ligne entre amis : coinche, dutch, tarot et président, dans le navigateur ou comme activité Discord. Claude Code a écrit le code. Je me suis occupé du découpage en jalons, des choix produit (règles, cosmétiques, admin), de la mise en ligne et de la base de données (Render, Neon), de la sécurité et des pages légales.`,
     en: `Online card games with friends: coinche, dutch, tarot and président, in the browser or as a Discord activity. Claude Code wrote the code. I handled the milestones, the product decisions (rules, cosmetics, admin), the deployment and database (Render, Neon), security and the legal pages.`
