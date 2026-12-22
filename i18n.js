@@ -112,12 +112,12 @@ const translations = {
 
   /* ---- PROJECTS ---- */
   'projects.title':  { fr: 'Projets',             en: 'Projects' },
-  'projects.sub':    { fr: 'Ce que je construis de moi-même, et ce qui vient du cursus.', en: 'What I build on my own, and what came out of coursework.' },
+  'projects.sub':    { fr: 'Mes projets perso, et ceux du cursus.', en: 'My own projects, and the ones from coursework.' },
 
   'projects.group.personal':      { fr: 'Projets personnels', en: 'Personal projects' },
   'projects.group.personal.note': {
     fr: `Menés en dehors des cours, sur mon temps, et maintenus dans la durée.`,
-    en: `Built outside of coursework, on my own time, and maintained over time.`
+    en: `Run outside of coursework, on my own time, and maintained over time.`
   },
   'projects.group.school':        { fr: 'Projets de cursus — Bachelor G.Tech', en: 'Coursework — Bachelor G.Tech' },
   'projects.group.school.note':   {
