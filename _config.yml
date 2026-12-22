@@ -1,0 +1,4 @@
+# Fichiers du dépôt à ne pas publier sur le site
+exclude:
+  - README.md
+  - CLAUDE.md
